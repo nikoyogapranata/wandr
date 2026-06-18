@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir *)",
+      "Bash(awk -F/ '{ *)",
+      "Bash(grep \"\\\\.swift$\")",
+      "Bash(ruby -e \"require 'xcodeproj'; puts 'ok'\")",
+      "Bash(awk '{print $2}')",
+      "Bash(grep -v \"TripDay\\\\|TripStop\\\\|StopDetail\\\\|StopCard\\\\|StopRow\\\\|StopCategory\\\\|GroqStop\\\\|InfoChip\\\\|MapPin\\\\|MapMarker\\\\|stop\\\\.\\\\|stop,\\\\|\\\\.stops\\\\b\\\\|day\\\\.\\\\|day,\\\\|day\\)\\\\|day {\\\\|day in\\\\|days\\\\.\")",
+      "Bash(grep -v \"\\\\.git\\\\|TripDay\\\\|GroqDay\\\\|dayNumber\\\\|day\\\\.\\\\|day,\\\\|day\\)\\\\|day {\\\\|day in\\\\|days\\\\.\\\\|days\\\\[\\\\|days\\\\.count\\\\|days\\\\.indices\\\\|flatMap\\\\|ForEach\\\\|// \")",
+      "Bash(grep -v \"\\\\.git\\\\|TripStop\\\\|GroqStop\\\\|StopCard\\\\|StopRow\\\\|StopDetail\\\\|StopCategory\\\\|stop\\\\.\\\\|stop,\\\\|stop\\)\\\\|stop {\\\\|stop in\\\\|stops\\\\.\\\\|stops\\\\[\\\\|annotationItems\\\\[stop\\\\]\\\\|InfoChip\\\\|MapPin\\\\|// \\\\|print\\\\|\\\\.isVisited\\\\|\\\\.imageURL\\\\|\\\\.foursquare\\\\|\\\\.rating\\\\|\\\\.startTime\\\\|\\\\.endTime\\\\|\\\\.notes\\\\|\\\\.address\\\\|\\\\.name\\\\|\\\\.category\\\\|\\\\.lat\\\\|\\\\.lon\\\\|\\\\.coord\")",
+      "Bash(curl *)",
+      "WebFetch(domain:docs.foursquare.com)",
+      "Bash(grep -E \"\\\\.swift$\")",
+      "Bash(uuidgen)"
+    ]
+  }
+}
